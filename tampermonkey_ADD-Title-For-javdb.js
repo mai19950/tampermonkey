@@ -6,6 +6,7 @@
 // @author       mai19950
 // @include      /^https:\/\/javdb\.com\/.*/
 // @include      /^https:\/\/javdb\d+\.com\/.*/
+// @require      https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=javdb.com
 // @grant        none
 // @downloadURL https://github.com/mai19950/tampermonkey/raw/main/tampermonkey_ADD-Title-For-javdb.js

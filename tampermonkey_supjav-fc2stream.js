@@ -21,6 +21,8 @@
 // @connect      evsishere.xyz
 // @connect      *.evsishere.xyz
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=supjav.com
+// @downloadURL  https://github.com/mai19950/tampermonkey/raw/main/tampermonkey_supjav-fc2stream.js
+// @updateURL    https://github.com/mai19950/tampermonkey/raw/main/tampermonkey_supjav-fc2stream.js
 // ==/UserScript==
 
 (function () {
